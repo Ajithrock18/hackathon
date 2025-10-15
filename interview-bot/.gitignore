@@ -1,0 +1,11 @@
+node_modules/
+**/node_modules/
+*.log
+dist/
+build/
+.env
+.env.local
+.env.*.local
+/.parcel-cache
+/.cache
+.DS_Store

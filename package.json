@@ -1,0 +1,14 @@
+{
+  "name": "interview-bot-root",
+  "version": "1.0.0",
+  "description": "Root package for Interview Bot",
+  "scripts": {
+    "dev": "concurrently \"cd interview-bot/backend && npm run dev\" \"cd interview-bot/frontend && npm run dev\""
+  },
+  "devDependencies": {
+    "concurrently": "^7.6.0"
+  },
+  "dependencies": {
+    "ws": "^8.18.3"
+  }
+}

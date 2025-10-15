@@ -1,0 +1,32 @@
+{
+  "sessionId": "db873dc6-2333-4a69-8ee2-5cddbfdef585",
+  "engineHost": "connect-eu.anam.ai/v1/webrtc/engines/anam-engine-5686888658-rvzvt",
+  "engineProtocol": "https",
+  "signallingEndpoint": "/v1/webrtc/engines/anam-engine-5686888658-rvzvt/ws",
+  "clientConfig": {
+    "maxWsReconnectAttempts": 5,
+    "expectedHeartbeatIntervalSecs": 5,
+    "iceServers": [
+      {
+        "credentialType": "password",
+        "urls": [
+          "stun:stun.relay.metered.ca:80"
+        ]
+      },
+      {
+        "credential": "spkGLyU5vosSyGKx",
+        "credentialType": "password",
+        "urls": [
+          "turn:global.relay.metered.ca:80",
+          "turn:global.relay.metered.ca:443",
+          "turn:global.relay.metered.ca:80?transport=tcp",
+          "turn:global.relay.metered.ca:443?transport=tcp"
+        ],
+        "username": "75533ce9605644d4873f8be0"
+      }
+    ]
+  },
+  "session_id": "db873dc6-2333-4a69-8ee2-5cddbfdef585",
+  "token": "eyJhbGciOiJIUzI1NiJ9.eyJhY2NvdW50SWQiOiJOZ2NRb2FPTm1SSlB2SEV5b0hxaGUtYndaeUQyZGRwbSIsInNlc3Npb25TdG9yZUlkIjoiODBmNTIwMzEtNWQwNC00ODIzLWJiMjAtYTU4MDFkMjRjYTUwIiwidHlwZSI6ImVwaGVtZXJhbCIsImFwaUtleUlkIjoiYjM0ZjJkN2QtODlkYS00MTBiLThhNDctOTc0YzNjOWRlZDVkIiwiaWF0IjoxNzYwMzc3OTcwLCJleHAiOjE3NjAzODE1NzB9._b_0onKrsGvILuLHdbrpSoHiPuwJmB2KuFRMT-bDGfM",
+  "expiresAt": 1760378272125
+}
