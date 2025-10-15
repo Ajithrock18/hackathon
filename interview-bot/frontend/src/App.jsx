@@ -2,8 +2,6 @@ import React from 'react';
 import { Switch, Route } from "wouter";
 import LandingPage from "./components/LandingPage";
 import Navbar from "./components/Navbar";
-import StartDemo from "./pages/StartDemo";
-import VirtualGenet from "./pages/VirtualGenet";
 import AgentPage from "./pages/Agent";
 
 function Router() {
@@ -12,10 +10,8 @@ function Router() {
       <Navbar />
       <Switch>
         <Route path="/" component={LandingPage} />
-        <Route path="/start" component={StartDemo} />
-        <Route path="/upload" component={VirtualGenet} />
-    <Route path="/agent" component={AgentPage} />
-    <Route path="/demo" component={AgentPage} />
+        <Route path="/agent" component={AgentPage} />
+        <Route path="/demo" component={AgentPage} />
       </Switch>
     </div>
   );
